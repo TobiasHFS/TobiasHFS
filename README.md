@@ -1,15 +1,14 @@
 # Tobias Falk
 
-I study Economics at LMU Munich. I use Codex and Google Antigravity extensively to explore ideas and build software.
+I study economics at LMU Munich. These are my hobby projects. Some are tools I wanted for studying, others are experiments with data or entries in coding competitions.
 
-These repositories contain heavily AI-assisted projects and experiments. They cover personal tools, competition work and small modelling exercises.
+I use Codex and Google Antigravity extensively. They wrote or revised a lot of the code and documentation you see here.
 
-- [Academic Paper Narrator](https://github.com/TobiasHFS/Academic-Paper-Narrator): PDF reading and narration with Gemini
-- [Kaggle Forecasting Experiments](https://github.com/TobiasHFS/kaggle-financial-forecasting-experiments): experiments for the MSCapital financial forecasting competition
-- [Kaggle EV Purchase Prediction](https://github.com/TobiasHFS/kaggle-ev-purchase-prediction): tabular classification experiments
-- [PD Model Validation](https://github.com/TobiasHFS/pd-model-validation): a synthetic validation exercise
-- [MacroMind](https://github.com/TobiasHFS/macromind): a market dashboard prototype
-- [Forecasting Consultancy Demo](https://github.com/TobiasHFS/forecasting-consultancy-demo): synthetic demand and inventory cases
-- [Kaggle Squares in Squares](https://github.com/TobiasHFS/kaggle-squares-in-squares): square-packing generators and geometry checks
+## A few projects
 
-Contact: falktobias.work@gmail.com
+- [Academic Paper Narrator](https://github.com/TobiasHFS/Academic-Paper-Narrator) reads PDFs aloud in English and German.
+- [MacroMind](https://github.com/TobiasHFS/macromind) puts market data and a portfolio simulator in a React dashboard.
+- [Forecasting demo](https://github.com/TobiasHFS/forecasting-consultancy-demo) compares how much stock a bakery would sell or throw away under different forecasts.
+- [PD model validation](https://github.com/TobiasHFS/pd-model-validation) looks for errors in a deliberately flawed credit risk model using synthetic data.
+
+On Kaggle I've tried [financial forecasting](https://github.com/TobiasHFS/kaggle-financial-forecasting-experiments), [predicting EV purchases](https://github.com/TobiasHFS/kaggle-ev-purchase-prediction) and [packing squares into a square](https://github.com/TobiasHFS/kaggle-squares-in-squares).
